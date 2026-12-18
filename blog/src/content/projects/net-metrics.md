@@ -3,7 +3,7 @@ title: 'Net Metrics'
 description: 'A comprehensive analytics platform for tracking and improving volleyball player performance through data-driven insights.'
 category: 'Sports Analytics'
 technologies: ['Python', 'React', 'PostgreSQL', 'TensorFlow', 'D3.js']
-image: '/netmetrics.png'
+image: '/assets/img/netmetrics-icon.png'
 featured: true
 status: 'in-progress'
 startDate: 'Mar 10 2024'
